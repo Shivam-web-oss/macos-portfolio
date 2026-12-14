@@ -8,11 +8,11 @@ export const CONTACTS = [
     avatarColor: "bg-gradient-to-tr from-indigo-500 to-purple-600",
   },
   {
-    id: "kuldeep",
-    name: "Kuldeep Rajput",
+    id: "shivam",
+    name: "Shivam Gupta",
     status: "My Profile",
     available: true,
-    avatar: "/contacts/avatars/kuldeep.webp",
+    avatar: "/contacts/avatars/shivam.webp",
     avatarColor: "bg-gradient-to-tr from-blue-500 to-indigo-600",
   },
   {

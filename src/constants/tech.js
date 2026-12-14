@@ -1,7 +1,7 @@
 export const techStack = [
-  { category: "Frontend", items: ["React.js", "Next.js", "TypeScript"] },
-  { category: "Styling", items: ["Tailwind CSS", "Sass", "CSS"] },
-  { category: "Backend", items: ["Node.js", "Express", "Rest API", "Bun", "TRPC"] },
-  { category: "Database", items: ["MongoDB", "PostgreSQL"] },
-  { category: "Dev Tools", items: ["Git", "GitHub", "Docker"] },
+  { category: "Languages", items: ["Python", "SQL", "JavaScript"] },
+  { category: "Frontend", items: ["React.js", "Next.js", "HTML", "CSS"] },
+  { category: "Backend & APIs", items: ["FastAPI", "REST APIs", "Pydantic", "SQLAlchemy"] },
+  { category: "Database", items: ["PostgreSQL", "MongoDB"] },
+  { category: "Dev Tools", items: ["Git", "GitHub", "Docker", "AWS", "Postman", "Swagger"] },
 ];

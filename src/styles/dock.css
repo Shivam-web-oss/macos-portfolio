@@ -46,7 +46,7 @@
   padding: 8px var(--dock-padding-x);
   gap: var(--dock-gap);
   border-radius: 20px;
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(8, 8, 8, 0.72);
   border: none;
   box-shadow: none;
   backdrop-filter: blur(12px);

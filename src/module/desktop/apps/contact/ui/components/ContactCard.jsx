@@ -2,9 +2,9 @@ import { Copy, Check } from "lucide-react";
 
 const ContactCard = ({ _label, email, phone, copied, onCopy }) => (
   <>
-    <img src={"/contacts/avatars/kuldeep.webp"} alt="kuldeep" className="w-20 rounded-full" />
+    <img src={"/contacts/avatars/shivam.webp"} alt="Shivam Gupta" className="w-20 rounded-full" />
     <h3>Let's Connect</h3>
-    <p>Full-stack developer building scalable apps—let's connect and create something impactful.</p>
+    <p>Python Full Stack Developer building backend APIs and full-stack applications.</p>
     <div
       className="flex items-center gap-3 cursor-pointer group"
       onClick={() => onCopy(email, "email")}

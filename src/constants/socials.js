@@ -19,7 +19,7 @@ export const socials = [
   },
   {
     id: 3,
-    text: "Twitter/X",
+    text: "LeetCode",
     icon: "/system/icons/social/twitter.svg",
     bg: "#ff866b",
     link: TWITTER_URL,

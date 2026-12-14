@@ -14,12 +14,12 @@ import useWidgetsStore from "@store/widgets";
 
 const projects = locations.work?.children ?? [];
 const desktopWallpapers = [
-  { id: "wallpaper", label: "Wallpaper 1", src: "/wallpapers/wallpaper.webp" },
-  { id: "wallpaper2", label: "Wallpaper 2", src: "/wallpapers/wallpaper2.webp" },
-  { id: "wallpaper3", label: "Wallpaper 3", src: "/wallpapers/wallpaper3.webp" },
-  { id: "wallpaper4", label: "Wallpaper 4", src: "/wallpapers/wallpaper4.webp" },
-  { id: "wallpaper5", label: "Wallpaper 5", src: "/wallpapers/wallpaper5.webp" },
-  { id: "wallpaper6", label: "Wallpaper 6", src: "/wallpapers/wallpaper6.webp" },
+  { id: "wallpaper", label: "Crimson Black", src: "/wallpapers/red-black.svg" },
+  { id: "wallpaper2", label: "Crimson Black 2", src: "/wallpapers/red-black.svg" },
+  { id: "wallpaper3", label: "Crimson Black 3", src: "/wallpapers/red-black.svg" },
+  { id: "wallpaper4", label: "Crimson Black 4", src: "/wallpapers/red-black.svg" },
+  { id: "wallpaper5", label: "Crimson Black 5", src: "/wallpapers/red-black.svg" },
+  { id: "wallpaper6", label: "Crimson Black 6", src: "/wallpapers/red-black.svg" },
 ];
 
 const Home = () => {

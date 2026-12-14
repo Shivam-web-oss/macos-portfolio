@@ -9,21 +9,21 @@ export const DEFAULT_BOOKMARKS = [
   },
   {
     id: 2,
-    title: "NewTube",
+    title: "VaultPulse.AI",
     url: PROJECT_1_URL,
     img: "/brands/youtube.webp",
   },
   {
     id: 3,
-    title: "Resuvee",
+    title: "Shop Manage",
     url: PROJECT_3_URL,
-    img: "/brands/resuvee.webp",
+    img: "/projects/desktop/shop-manage.webp",
   },
   {
     id: 4,
-    title: "Coursenva",
+    title: "Whispr",
     url: PROJECT_2_URL,
-    img: "/brands/coursenva.webp",
+    img: "/projects/desktop/whispr.svg",
   },
   {
     id: 5,

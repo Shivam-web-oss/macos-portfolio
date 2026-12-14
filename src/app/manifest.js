@@ -1,4 +1,4 @@
-const OWNER_NAME = "Kuldeep Rajput";
+const OWNER_NAME = "Shivam Gupta";
 const SITE_NAME = `${OWNER_NAME} - macOS Portfolio`;
 const SITE_DESCRIPTION =
   "Interactive macOS-inspired developer portfolio with desktop apps, mobile views, projects, resume, and Siri assistant.";

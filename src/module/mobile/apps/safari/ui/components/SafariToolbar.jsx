@@ -660,8 +660,8 @@ const SafariMobileHeader = ({ projects }) => {
                       if (urlLower.includes("newtube") || urlLower.includes("youtube")) {
                         return (
                           <img
-                            src="/projects/desktop/newtube.webp"
-                            alt="NewTube"
+                            src="/projects/desktop/vaultpulse.webp"
+                            alt="VaultPulse.AI"
                             className="w-full h-full object-cover object-top"
                           />
                         );
@@ -669,8 +669,8 @@ const SafariMobileHeader = ({ projects }) => {
                       if (urlLower.includes("course") || urlLower.includes("coursenva")) {
                         return (
                           <img
-                            src="/projects/desktop/coursenva.webp"
-                            alt="Coursenva"
+                            src="/projects/desktop/whispr.svg"
+                            alt="Whispr"
                             className="w-full h-full object-cover object-top"
                           />
                         );
@@ -678,8 +678,8 @@ const SafariMobileHeader = ({ projects }) => {
                       if (urlLower.includes("resuvee") || urlLower.includes("resume")) {
                         return (
                           <img
-                            src="/projects/desktop/resuvee.webp"
-                            alt="Resuvee"
+                            src="/projects/desktop/shop-manage.webp"
+                            alt="Shop Manage"
                             className="w-full h-full object-cover object-top"
                           />
                         );
@@ -687,8 +687,8 @@ const SafariMobileHeader = ({ projects }) => {
                       if (urlLower.includes("docs")) {
                         return (
                           <img
-                            src="/projects/desktop/docs-editor.webp"
-                            alt="Docs Editor"
+                            src="/projects/desktop/mbg-card.svg"
+                            alt="MBG Card Integration"
                             className="w-full h-full object-cover object-top"
                           />
                         );

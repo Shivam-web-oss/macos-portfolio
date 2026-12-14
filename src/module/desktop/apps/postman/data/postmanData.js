@@ -14,7 +14,7 @@ const MOCK_COLLECTIONS = [
         name: "Update Profile",
         method: "PUT",
         url: "https://api.dev/v1/profile",
-        body: '{\n  "name": "Kuldeep Rajput",\n  "role": "Senior Full Stack Engineer",\n  "location": "Mumbai, India"\n}',
+        body: '{\n  "name": "Shivam Gupta",\n  "role": "Python Full Stack Developer",\n  "location": "Bhopal, Madhya Pradesh"\n}',
       },
       {
         id: "req_login",

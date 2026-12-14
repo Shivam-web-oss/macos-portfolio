@@ -250,7 +250,7 @@ const LoginScreen = ({ onLogin, isMobile }) => {
       <div
         className="fixed inset-0 z-50 flex flex-col items-center justify-between text-white select-none overflow-hidden"
         style={{
-          backgroundImage: "url('/wallpapers/mobile/mobile-wallpaper.webp')",
+          backgroundImage: "url('/wallpapers/mobile/red-black.svg')",
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -262,8 +262,8 @@ const LoginScreen = ({ onLogin, isMobile }) => {
         }}
       >
         {/* Dynamic abstract wallpaper patterns */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-purple-900/30 via-transparent to-transparent pointer-events-none z-0" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-900/40 via-transparent to-transparent pointer-events-none z-0" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-red-950/35 via-transparent to-transparent pointer-events-none z-0" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-red-700/25 via-transparent to-transparent pointer-events-none z-0" />
 
         {/* Flashlight screen effect */}
         {flashlightActive && (
@@ -313,7 +313,7 @@ const LoginScreen = ({ onLogin, isMobile }) => {
             {/* Notification preview (iOS Widget style) */}
             <div className="w-full max-w-sm bg-white/5 backdrop-blur-xl border border-white/5 rounded-2xl p-4 flex gap-3.5 shadow-xl animate-bounce duration-[3000ms] mt-10">
               <img
-                src="/contacts/avatars/kuldeep.webp"
+                src="/contacts/avatars/shivam.webp"
                 alt="Profile Avatar"
                 className="w-10 h-10 rounded-xl object-cover border border-white/10 shadow-sm shrink-0"
               />
@@ -323,7 +323,7 @@ const LoginScreen = ({ onLogin, isMobile }) => {
                   <span className="text-[9px] text-white/50 font-medium">now</span>
                 </div>
                 <p className="text-[11px] text-white/95 leading-normal mt-0.5 truncate font-semibold">
-                  Kuldeep rajput's Portfolio
+                  Shivam Gupta's Portfolio
                 </p>
                 <p className="text-[10px] text-white/60 leading-normal truncate">
                   Swipe up or Tap to view portfolio. Passcode is {new Date().getFullYear()}.
@@ -534,7 +534,7 @@ const LoginScreen = ({ onLogin, isMobile }) => {
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center relative bg-neutral-950">
                   <img
-                    src="/contacts/avatars/kuldeep.webp"
+                    src="/contacts/avatars/shivam.webp"
                     alt="Mock viewfinder"
                     className="w-full h-full object-cover opacity-50 transition-all duration-300"
                     style={{
@@ -769,7 +769,7 @@ const LoginScreen = ({ onLogin, isMobile }) => {
             {/* Bottom Profile and Prompt */}
             <div className="flex flex-col items-center gap-4">
               <img
-                src="/contacts/avatars/kuldeep.webp"
+                src="/contacts/avatars/shivam.webp"
                 alt="Profile Avatar"
                 className="w-10 h-10 rounded-full object-cover border border-white/20 shadow-md"
               />
@@ -808,12 +808,12 @@ const LoginScreen = ({ onLogin, isMobile }) => {
               <div className={error ? "shake-animation" : ""}>
                 <div className="flex flex-col items-center">
                   <img
-                    src="/contacts/avatars/kuldeep.webp"
+                    src="/contacts/avatars/shivam.webp"
                     alt="User Profile"
                     className="w-28 h-28 sm:w-32 sm:h-32 rounded-full object-cover shadow-lg border-2 border-white/20 mb-4"
                   />
                   <h1 className="text-white text-2xl font-medium tracking-wide mb-6 drop-shadow-md">
-                    Kuldeep rajput
+                    Shivam Gupta
                   </h1>
 
                   <form

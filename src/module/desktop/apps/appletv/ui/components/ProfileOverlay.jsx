@@ -54,10 +54,10 @@ const ProfileOverlay = ({ isOpen, onClose, appName = "appletv" }) => {
 
   if (!isOpen) return null;
 
-  const displayName = profile?.name || "Kuldeep Rajput";
+  const displayName = profile?.name || "Shivam Gupta";
   const bio = profile?.bio || "Full Stack Developer | Building premium macOS Web Portfolios";
   const location = profile?.location || "India";
-  const avatarUrl = profile?.avatar_url || "/contacts/avatars/kuldeep.webp";
+  const avatarUrl = profile?.avatar_url || "/contacts/avatars/shivam.webp";
 
   return (
     <div className="absolute inset-0 bg-black/30 backdrop-blur-[2px] z-[999] flex items-center justify-center p-4">
@@ -87,7 +87,7 @@ const ProfileOverlay = ({ isOpen, onClose, appName = "appletv" }) => {
                 alt={displayName}
                 className="w-16 h-16 rounded-full object-cover border-2 border-white shadow-md"
                 onError={(e) => {
-                  e.target.src = "/contacts/avatars/kuldeep.webp";
+                  e.target.src = "/contacts/avatars/shivam.webp";
                 }}
               />
               <div className="absolute -bottom-1 -right-1 bg-blue-500 text-white p-0.5 rounded-full shadow-sm">

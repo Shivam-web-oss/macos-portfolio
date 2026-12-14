@@ -3,7 +3,7 @@
 
 # macOS Portfolio
 
-**Kuldeep Rajput's interactive portfolio, built as a macOS-inspired desktop.**
+**Shivam Gupta's interactive portfolio, built as a macOS-inspired desktop.**
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](https://react.dev/)
@@ -24,7 +24,7 @@
 
 ## About
 
-Explore Kuldeep's work through project folders, app windows, a dock, and desktop widgets. The interface includes a mobile layout while keeping the feel of a macOS desktop.
+Explore Shivam's work through project folders, app windows, a dock, and desktop widgets. The interface includes a mobile layout while keeping the feel of a macOS desktop.
 
 ## Video Walkthrough
 
@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/905d6356-7435-469f-bf9e-114680374458
 Requires Node.js 20.9 or later.
 
 ```bash
-git clone https://github.com/kuldeeprajput-dev/macos-portfolio.git
+git clone https://github.com/Shivam-web-oss/macos-portfolio.git
 cd macos-portfolio
 npm install
 cp .env.example .env.local
@@ -102,4 +102,4 @@ This project is available under the [MIT License](./LICENSE).
 
 ## Support & Feedback
 
-If you find this project helpful, please consider giving it a ⭐ star on [GitHub](https://github.com/kuldeeprajput-dev/macos-portfolio)!
+If you find this project helpful, please consider giving it a ⭐ star on [GitHub](https://github.com/Shivam-web-oss/macos-portfolio)!

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#09090b"/><stop offset="1" stop-color="#17070a"/></linearGradient></defs>
+  <rect width="1440" height="900" fill="url(#bg)"/><circle cx="240" cy="760" r="300" fill="#dc2626" opacity=".12"/>
+  <rect x="70" y="70" width="1300" height="760" rx="28" fill="#111113" stroke="#3f3f46"/>
+  <rect x="70" y="70" width="250" height="760" rx="28" fill="#18181b"/>
+  <text x="110" y="125" fill="#fafafa" font-family="Arial" font-size="26" font-weight="700">MBG Card</text>
+  <text x="110" y="210" fill="#f87171" font-family="Arial" font-size="18" font-weight="700">API WORKFLOWS</text>
+  <text x="110" y="260" fill="#d4d4d8" font-family="Arial" font-size="20">Overview</text>
+  <text x="110" y="310" fill="#71717a" font-family="Arial" font-size="20">Endpoints</text>
+  <text x="110" y="360" fill="#71717a" font-family="Arial" font-size="20">Integrations</text>
+  <rect x="360" y="120" width="940" height="120" rx="18" fill="#1c1919"/>
+  <text x="400" y="170" fill="#a1a1aa" font-family="Arial" font-size="18">SYSTEM STATUS</text>
+  <text x="400" y="215" fill="#fafafa" font-family="Arial" font-size="34" font-weight="700">API services operational</text>
+  <rect x="360" y="280" width="280" height="220" rx="18" fill="#18181b" stroke="#27272a"/>
+  <text x="400" y="330" fill="#a1a1aa" font-family="Arial" font-size="18">FASTAPI</text><text x="400" y="390" fill="#fafafa" font-family="Arial" font-size="42" font-weight="700">Endpoints</text>
+  <rect x="660" y="280" width="280" height="220" rx="18" fill="#18181b" stroke="#27272a"/>
+  <text x="700" y="330" fill="#a1a1aa" font-family="Arial" font-size="18">DATABASE</text><text x="700" y="390" fill="#fafafa" font-family="Arial" font-size="42" font-weight="700">PostgreSQL</text>
+  <rect x="960" y="280" width="340" height="220" rx="18" fill="#18181b" stroke="#27272a"/>
+  <text x="1000" y="330" fill="#a1a1aa" font-family="Arial" font-size="18">INTEGRATIONS</text><text x="1000" y="390" fill="#fafafa" font-family="Arial" font-size="42" font-weight="700">Meta APIs</text>
+  <rect x="360" y="540" width="940" height="220" rx="18" fill="#18181b" stroke="#27272a"/>
+  <text x="400" y="590" fill="#a1a1aa" font-family="Arial" font-size="18">RECENT ACTIVITY</text>
+  <text x="400" y="650" fill="#f4f4f5" font-family="Courier New" font-size="20">POST /auth/login       200 OK</text>
+  <text x="400" y="700" fill="#f4f4f5" font-family="Courier New" font-size="20">GET  /integrations     200 OK</text>
+</svg>

@@ -12,37 +12,36 @@ import {
 export const projects = [
   {
     id: 1,
-    title: "NewTube",
+    title: "VaultPulse.AI",
     description:
-      "A modern video streaming application built with Next.js, Tailwind CSS, tRPC, and PostgreSQL.",
-    image: "/projects/desktop/newtube.webp",
+      "A data intelligence platform built with Python, FastAPI, React.js, REST APIs, and web data collection.",
+    image: "/projects/desktop/vaultpulse.webp",
     link: PROJECT_1_URL,
     github: PROJECT_1_GITHUB,
   },
   {
     id: 2,
-    title: "Coursenva",
-    description:
-      "AI-powered free course finder and custom learning roadmap generator discovering top courses across the web.",
-    image: "/projects/desktop/coursenva.webp",
+    title: "Whispr",
+    description: "A React.js web application with JavaScript and REST API integrations.",
+    image: "/projects/desktop/whispr.svg",
     link: PROJECT_2_URL,
     github: PROJECT_2_GITHUB,
   },
   {
     id: 3,
-    title: "Resuvee",
+    title: "Shop Manage",
     description:
-      "Build and analyze resumes with customizable templates, AI writing suggestions, ATS insights, and PDF or DOCX export.",
-    image: "/projects/desktop/resuvee.webp",
+      "A Next.js business management application using Supabase and PostgreSQL-backed workflows.",
+    image: "/projects/desktop/shop-manage.webp",
     link: PROJECT_3_URL,
     github: PROJECT_3_GITHUB,
   },
   {
     id: 4,
-    title: "Docs Editor",
+    title: "MBG Card Integration",
     description:
-      "A powerful, real-time collaborative document editor built with Next.js, Tiptap, Liveblocks, and Convex.",
-    image: "/projects/desktop/docs-editor.webp",
+      "Backend API and Meta platform integration work built around FastAPI, authentication, and database operations.",
+    image: "/projects/desktop/mbg-card.svg",
     link: PROJECT_4_URL,
     github: PROJECT_4_GITHUB,
   },

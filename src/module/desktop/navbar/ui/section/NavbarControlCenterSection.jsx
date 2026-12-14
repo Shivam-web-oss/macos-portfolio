@@ -43,7 +43,7 @@ const NavbarControlCenterSection = ({
   const [mounted, setMounted] = useState(false);
 
   const [profile, setProfile] = useState({
-    name: "Kuldeep Rajput",
+    name: "Shivam Gupta",
     avatar_url: null,
     login: GITHUB_USERNAME,
     email: `${GITHUB_USERNAME}@users.noreply.github.com`,
@@ -63,7 +63,7 @@ const NavbarControlCenterSection = ({
       .then((data) => {
         if (data && data.login) {
           setProfile({
-            name: data.name || "Kuldeep Rajput",
+            name: data.name || "Shivam Gupta",
             avatar_url: data.avatar_url,
             login: data.login,
             email: data.email || `${data.login}@users.noreply.github.com`,
@@ -88,7 +88,7 @@ const NavbarControlCenterSection = ({
   const wifiNetworksList = [
     { name: "Home Network", locked: true, strength: "strong" },
     { name: "Coffee Shop 5G", locked: true, strength: "medium" },
-    { name: "iPhone (Kuldeep)", locked: true, strength: "strong" },
+    { name: "iPhone (Shivam)", locked: true, strength: "strong" },
     { name: "Airport Free WiFi", locked: false, strength: "weak" },
   ];
 
@@ -604,7 +604,7 @@ const NavbarControlCenterSection = ({
                             src={
                               currentUserMode === "admin"
                                 ? profile.avatar_url
-                                : "/contacts/avatars/kuldeep.webp"
+                                : "/contacts/avatars/shivam.webp"
                             }
                             className="w-11 h-11 rounded-full border border-white/20 shadow-md shrink-0 object-cover"
                             alt="Profile Avatar"
@@ -795,7 +795,7 @@ const NavbarControlCenterSection = ({
                         >
                           {currentUserMode === "admin"
                             ? "Launch Guest Mode"
-                            : "Switch back to Admin (Kuldeep)"}
+                            : "Switch back to Admin (Shivam)"}
                         </button>
                       </div>
                     </div>

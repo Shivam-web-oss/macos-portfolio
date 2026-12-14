@@ -1,10 +1,10 @@
 import { TWITTER_URL } from "../constants/env";
 import { absoluteSiteUrl } from "./site-url";
 
-export const OWNER_NAME = "Kuldeep Rajput";
+export const OWNER_NAME = "Shivam Gupta";
 export const SITE_NAME = `${OWNER_NAME} | macOS Portfolio`;
 export const SITE_DESCRIPTION =
-  "Explore Kuldeep Rajput's macOS-inspired developer portfolio, featured projects, skills, and interactive desktop apps.";
+  "Explore Shivam Gupta's macOS-inspired Python full-stack developer portfolio, featured projects, skills, and interactive desktop apps.";
 
 const previewImage = absoluteSiteUrl("/og-image/og-image.png");
 const twitterHandle = new URL(TWITTER_URL).pathname.split("/").filter(Boolean)[0];
@@ -28,7 +28,7 @@ export function pageMetadata({ path = "/", title = SITE_NAME, description = SITE
           url: previewImage,
           width: 1629,
           height: 965,
-          alt: "Kuldeep Rajput's macOS portfolio desktop preview",
+          alt: "Shivam Gupta's macOS portfolio desktop preview",
         },
       ],
     },

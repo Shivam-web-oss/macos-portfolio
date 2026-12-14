@@ -51,7 +51,11 @@ body {
   width: 100dvw;
   overflow: hidden;
   height: 100dvh;
-  background-image: url("/wallpapers/wallpaper.webp");
+  background-color: #050505;
+  background-image:
+    radial-gradient(circle at 78% 32%, rgba(225, 29, 46, 0.24), transparent 34%),
+    linear-gradient(135deg, rgba(255, 69, 84, 0.08), transparent 38%),
+    url("/wallpapers/red-black.svg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -66,6 +70,6 @@ body {
 
 @media (max-width: 767px) {
   body {
-    background-image: url("/wallpapers/mobile/mobile-wallpaper.webp") !important;
+    background-image: url("/wallpapers/mobile/red-black.svg") !important;
   }
 }

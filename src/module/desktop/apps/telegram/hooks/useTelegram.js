@@ -38,8 +38,8 @@ const useTelegram = () => {
   const [drawerSection, setDrawerSection] = useState("menu");
 
   const [userProfile, setUserProfile] = useState({
-    name: "Kuldeep Rajput",
-    username: "@kuldeeprajput_dev",
+    name: "Shivam Gupta",
+    username: "@shivam_web_oss",
     bio: "Full Stack Engineer | React, Next.js, Node.js & TypeScript enthusiast.",
     phone: "+91 ••••• •••••",
   });
@@ -116,16 +116,16 @@ const useTelegram = () => {
 
         if (cmd.includes("/start")) {
           reply =
-            "Hello! I am your Telegram assistant. Type `/projects`, `/skills`, or `/contact` to browse Kuldeep's portfolio.";
+            "Hello! I am your Telegram assistant. Type `/projects`, `/skills`, or `/contact` to browse Shivam's portfolio.";
         } else if (cmd.includes("/project")) {
           reply =
-            "Here are some top projects:\n1. **NewTube**: Video platform built with Next.js, Mux & PostgreSQL.\n2. **Coursenva**: AI-powered course finder and roadmap generator.\n3. **Resuvee**: AI resume builder and ATS analyzer.\n4. **Docs Editor**: Live rich-text document collaboration.";
+            "Here are some top projects:\n1. **VaultPulse.AI**: Python and FastAPI data intelligence platform.\n2. **Whispr**: React.js web application with API integrations.\n3. **Shop Manage**: Next.js and Supabase business management app.\n4. **MBG Card**: FastAPI and database-backed API integrations.";
         } else if (cmd.includes("/skill") || cmd.includes("/tech")) {
           reply =
             "Core Stack:\n• **Frontend**: React, Next.js, TypeScript\n• **Styling**: CSS, Sass, Tailwind CSS\n• **Backend**: Node.js, Express, Bun, tRPC\n• **Databases**: PostgreSQL, MongoDB\n• **Tools**: Git, GitHub, Docker";
         } else if (cmd.includes("/contact")) {
           reply =
-            "Get in touch:\n• Email: kuldeeprajput.dev@gmail.com\n• Twitter: @kuldeepdotcom\n• LinkedIn: /in/kuldeepdotcom";
+            "Get in touch:\n• Email: guptshivam7415@gmail.com\n• Phone: +91 9827390566\n• GitHub: github.com/Shivam-web-oss";
         } else if (cmd.includes("/help")) {
           reply =
             "Available Commands:\n• `/start` - Start the helper\n• `/projects` - List developer projects\n• `/skills` - View technical skill list\n• `/contact` - Get direct emails/socials";
@@ -154,7 +154,7 @@ const useTelegram = () => {
           ),
         );
       }, 1500);
-    } else if (activeChat.id === "kuldeep") {
+    } else if (activeChat.id === "shivam") {
       setIsTyping(true);
       setTimeout(() => {
         setIsTyping(false);
@@ -174,12 +174,12 @@ const useTelegram = () => {
           normalized.includes("work")
         ) {
           reply =
-            "I'm currently open to new roles and freelancing opportunities! Let's schedule a call. Drop me a line at kuldeeprajput.dev@gmail.com.";
+            "I'm currently open to new roles and freelancing opportunities! Let's schedule a call. Drop me a line at guptshivam7415@gmail.com.";
         }
 
         setChats((prev) =>
           prev.map((c) =>
-            c.id === "kuldeep"
+            c.id === "shivam"
               ? {
                   ...c,
                   messages: [

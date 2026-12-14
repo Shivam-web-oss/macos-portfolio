@@ -15,7 +15,7 @@ const CallInProgress = ({
   formatTimer,
 }) => {
   const [videoError, setVideoError] = useState(false);
-  const [profileAvatar, setProfileAvatar] = useState("/contacts/avatars/kuldeep.webp");
+  const [profileAvatar, setProfileAvatar] = useState("/contacts/avatars/shivam.webp");
 
   useEffect(() => {
     fetch(`https://api.github.com/users/${GITHUB_USERNAME}`)
@@ -28,17 +28,17 @@ const CallInProgress = ({
       .catch((err) => console.error("Error fetching profile avatar:", err));
   }, []);
 
-  const isKuldeep = activeCall.name?.toLowerCase().includes("kuldeep");
+  const isShivam = activeCall.name?.toLowerCase().includes("shivam");
   const isBhavesh = activeCall.name?.toLowerCase().includes("bhavesh");
   const isMahabub = activeCall.name?.toLowerCase().includes("mahabub");
-  const videoUrl = isKuldeep
-    ? process.env.NEXT_PUBLIC_VIDEOCALL_KULDEEPRAJPUT
+  const videoUrl = isShivam
+    ? process.env.NEXT_PUBLIC_VIDEOCALL_SHIVAMRAJPUT
     : isBhavesh
       ? process.env.NEXT_PUBLIC_VIDEOCALL_BHAVESH_KUMAR
       : isMahabub
         ? process.env.NEXT_PUBLIC_VIDEOCALL_MAHABUB
         : "";
-  const showVideo = (isKuldeep || isBhavesh || isMahabub) && videoUrl && !videoError;
+  const showVideo = (isShivam || isBhavesh || isMahabub) && videoUrl && !videoError;
   const showAvatar =
     activeCall.type === "audio" || cameraMuted || activeCall.status === "ringing" || !showVideo;
   const videoUnavailable =

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#09090b"/>
+  <rect x="20" y="36" width="350" height="772" rx="32" fill="#18181b" stroke="#3f3f46"/>
+  <text x="195" y="90" text-anchor="middle" fill="#fafafa" font-family="Arial" font-size="24" font-weight="700">Whispr</text>
+  <rect x="48" y="130" width="294" height="86" rx="18" fill="#27272a"/>
+  <text x="70" y="167" fill="#fb7185" font-family="Arial" font-size="14" font-weight="700">PROJECT UPDATES</text>
+  <text x="70" y="196" fill="#fafafa" font-family="Arial" font-size="18">Frontend components ready</text>
+  <rect x="48" y="244" width="294" height="120" rx="18" fill="#f8fafc"/>
+  <text x="70" y="280" fill="#52525b" font-family="Arial" font-size="16">React interface</text>
+  <text x="70" y="308" fill="#52525b" font-family="Arial" font-size="16">API workflows</text>
+  <text x="70" y="336" fill="#52525b" font-family="Arial" font-size="16">Application services</text>
+  <rect x="48" y="390" width="294" height="88" rx="18" fill="#e11d48"/>
+  <text x="195" y="440" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="700">Team conversation</text>
+  <rect x="48" y="716" width="294" height="54" rx="27" fill="#27272a"/><text x="70" y="749" fill="#a1a1aa" font-family="Arial" font-size="16">Write a message...</text>
+</svg>

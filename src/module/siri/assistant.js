@@ -15,13 +15,13 @@ import {
   PORTFOLIO_URL,
 } from "@constants";
 
-const OWNER_NAME = "Kuldeep Rajput";
+const OWNER_NAME = "Shivam Gupta";
 
 const FALLBACK_PROJECT_LINKS = {
-  newtube: PROJECT_1_URL,
-  coursenva: PROJECT_2_URL,
-  resume: PROJECT_3_URL,
-  docs: PROJECT_4_URL,
+  vaultpulse: PROJECT_1_URL,
+  whispr: PROJECT_2_URL,
+  shop: PROJECT_3_URL,
+  mbg: PROJECT_4_URL,
 };
 
 const FALLBACK_SOCIAL_LINKS = {
@@ -33,34 +33,20 @@ const FALLBACK_SOCIAL_LINKS = {
 
 const PROJECT_META = {
   1: {
-    key: "newtube",
-    aliases: ["newtube", "new tube", "youtube clone", "video streaming", "video app"],
+    key: "vaultpulse",
+    aliases: ["vaultpulse", "vault pulse", "data intelligence", "web data collection"],
   },
   2: {
-    key: "coursenva",
-    aliases: [
-      "coursenva",
-      "ai course finder",
-      "course finder",
-      "course search",
-      "free course finder",
-      "learning roadmaps",
-      "courses",
-    ],
+    key: "whispr",
+    aliases: ["whispr", "react web app", "frontend", "api integration"],
   },
   3: {
-    key: "resume",
-    aliases: ["resuvee", "resume", "resume builder", "ats analyzer", "resume analyzer"],
+    key: "shop",
+    aliases: ["shop manage", "business management", "supabase", "postgresql"],
   },
   4: {
-    key: "docs",
-    aliases: [
-      "docs editor",
-      "document editor",
-      "collaborative editor",
-      "real time editor",
-      "documents editor",
-    ],
+    key: "mbg",
+    aliases: ["mbg card", "fastapi", "meta integration", "instagram", "facebook", "whatsapp"],
   },
 };
 
@@ -459,14 +445,14 @@ const handleProjectCommand = (query, actions) => {
 const handleLocationCommand = (query, actions) => {
   if (hasAny(query, ["about portfolio", "portfolio info", "about this portfolio"])) {
     return makeResult(
-      "This is Kuldeep Rajput's interactive macOS-style portfolio, built with React and Next.js. Visitors can explore his projects, apps, and developer profile.",
+      "This is Shivam Gupta's interactive macOS-style portfolio, built with Python, FastAPI, React.js, and Next.js. Visitors can explore his projects, apps, and developer profile.",
       { listenAfter: true },
     );
   }
 
   if (hasAny(query, ["who am i", "tell me about myself"])) {
     return makeResult(
-      "I can't identify visitors, but I can tell you about Kuldeep Rajput and his work.",
+      "I can't identify visitors, but I can tell you about Shivam Gupta and his work.",
       { listenAfter: true },
     );
   }
@@ -476,32 +462,32 @@ const handleLocationCommand = (query, actions) => {
     !hasAny(query, OPEN_INTENTS)
   ) {
     return makeResult(
-      `On this portfolio, About Me introduces ${OWNER_NAME}. He builds interactive web experiences with JavaScript, React, and Next.js.`,
+      `On this portfolio, About Me introduces ${OWNER_NAME}. He builds FastAPI backends and full-stack applications with Python, React.js, and Next.js.`,
       { listenAfter: true },
     );
   }
 
-  // Informational queries about Kuldeep
+  // Informational queries about Shivam
   if (
     hasAny(query, [
-      "tell me about kuldeep",
-      "tell me about rajput",
-      "tell me about kuldeep rajput",
-      "who is kuldeep",
-      "who is rajput",
-      "who is kuldeep rajput",
-      "say about kuldeep",
-      "say about rajput",
-      "say about kuldeep rajput",
+      "tell me about shivam",
+      "tell me about gupta",
+      "tell me about shivam gupta",
+      "who is shivam",
+      "who is gupta",
+      "who is shivam gupta",
+      "say about shivam",
+      "say about gupta",
+      "say about shivam gupta",
     ]) ||
-    query === "kuldeep" ||
-    query === "rajput" ||
-    query === "kuldeep rajput" ||
-    ((containsTerm(query, "kuldeep") || containsTerm(query, "rajput")) &&
+    query === "shivam" ||
+    query === "gupta" ||
+    query === "shivam gupta" ||
+    ((containsTerm(query, "shivam") || containsTerm(query, "gupta")) &&
       !hasAny(query, OPEN_INTENTS))
   ) {
     return makeResult(
-      `${OWNER_NAME} is a web developer focused on React, Next.js, and polished interactive portfolio experiences.`,
+      `${OWNER_NAME} is a Python Full Stack Developer focused on FastAPI, REST APIs, PostgreSQL, MongoDB, React.js, and Next.js.`,
       { listenAfter: true },
     );
   }
@@ -513,9 +499,9 @@ const handleLocationCommand = (query, actions) => {
       "open about me",
       "open about",
       "about me",
-      "about kuldeep",
-      "about rajput",
-      "about kuldeep rajput",
+      "about shivam",
+      "about gupta",
+      "about shivam gupta",
       "developer profile",
     ])
   ) {
@@ -664,9 +650,7 @@ export const executeSiriCommand = (text, actions = {}) => {
 
 export const getSiriSystemPrompt = (query = "") => {
   const question = normalizeText(query);
-  const isPortfolioQuestion = /project|portfolio|work|build|create|kuldeep|developer/.test(
-    question,
-  );
+  const isPortfolioQuestion = /project|portfolio|work|build|create|shivam|developer/.test(question);
   const projects = isPortfolioQuestion
     ? getProjectRecords()
     : getProjectRecords().filter((project) =>
@@ -682,8 +666,8 @@ export const getSiriSystemPrompt = (query = "") => {
     ? techStack.map((group) => `${group.category}: ${group.items.join(", ")}`).join("; ")
     : "";
   const contactDetails = /contact|email|reach|hire|collaborat/.test(question)
-    ? ` Visitors can contact Kuldeep at ${EMAIL}.`
+    ? ` Visitors can contact Shivam at ${EMAIL}.`
     : "";
 
-  return `You are ${OWNER_NAME}'s portfolio assistant for site visitors. You are not Kuldeep, and the visitor is not assumed to be Kuldeep. Speak about his work in third person. Answer visitors naturally in English, usually in one or two short sentences. For claims about Kuldeep, use only the portfolio facts provided here; say when a detail is unknown. You may answer general questions too. Never claim to control the visitor's real device or to have completed an action. Local app commands are handled separately. Kuldeep builds web apps with JavaScript, React, and Next.js.${projectDetails ? ` His projects: ${projectDetails}.` : ""}${skillDetails ? ` His skills: ${skillDetails}.` : ""}${contactDetails}`;
+  return `You are ${OWNER_NAME}'s portfolio assistant for site visitors. You are not Shivam, and the visitor is not assumed to be Shivam. Speak about his work in third person. Answer visitors naturally in English, usually in one or two short sentences. For claims about Shivam, use only the portfolio facts provided here; say when a detail is unknown. You may answer general questions too. Never claim to control the visitor's real device or to have completed an action. Local app commands are handled separately. Shivam builds Python and FastAPI backends and full-stack applications with React.js and Next.js.${projectDetails ? ` His projects: ${projectDetails}.` : ""}${skillDetails ? ` His skills: ${skillDetails}.` : ""}${contactDetails}`;
 };

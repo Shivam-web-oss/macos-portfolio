@@ -48,7 +48,7 @@ const useCalendar = () => {
     return [
       {
         id: "1",
-        title: "Kuldeep's Portfolio Review 🎂",
+        title: "Shivam's Portfolio Review 🎂",
         date: todayStr,
         start: "09:00",
         end: "10:30",

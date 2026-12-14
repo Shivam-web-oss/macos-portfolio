@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.58" stop-color="#100507"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#e11d2e" stop-opacity=".72"/>
+      <stop offset=".28" stop-color="#9f0d1c" stop-opacity=".42"/>
+      <stop offset=".68" stop-color="#300409" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4554" stop-opacity="0"/>
+      <stop offset=".58" stop-color="#ff4554" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#base)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <path d="M-180 970 C330 750 650 330 1050 40 C1260-110 1510-120 1740 20 C1430 190 1200 460 980 760 C760 1028 380 1140-180 1100Z" fill="#210308" opacity=".62"/>
+  <path d="M-100 1020 C410 700 790 610 1240 230 C1440 62 1630 20 1920 130 C1550 260 1340 520 1120 750 C820 1060 410 1180-100 1110Z" fill="url(#beam)" opacity=".75"/>
+  <ellipse cx="1450" cy="260" rx="360" ry="210" fill="#ff1f34" opacity=".07"/>
+  <ellipse cx="250" cy="900" rx="420" ry="260" fill="#800715" opacity=".22"/>
+</svg>

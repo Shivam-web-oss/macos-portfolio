@@ -23,7 +23,7 @@ const AppStoreSection = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedApp, setSelectedApp] = useState(null);
   const [showProfile, setShowProfile] = useState(false);
-  const [profileUrl, setProfileUrl] = useState("/contacts/avatars/kuldeep.webp");
+  const [profileUrl, setProfileUrl] = useState("/contacts/avatars/shivam.webp");
   const [showHeader, setShowHeader] = useState(true);
   const [forwardDestination, setForwardDestination] = useState(null);
 
@@ -245,7 +245,7 @@ const AppStoreSection = () => {
             className="w-full h-full object-cover"
             onError={(e) => {
               e.target.onerror = null;
-              e.target.src = "/contacts/avatars/kuldeep.webp";
+              e.target.src = "/contacts/avatars/shivam.webp";
             }}
           />
         </button>

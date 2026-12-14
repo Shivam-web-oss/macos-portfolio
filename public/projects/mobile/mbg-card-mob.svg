@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#09090b"/>
+  <rect x="20" y="36" width="350" height="772" rx="32" fill="#18181b" stroke="#3f3f46"/>
+  <text x="48" y="90" fill="#fafafa" font-family="Arial" font-size="24" font-weight="700">MBG Card</text>
+  <text x="48" y="120" fill="#f87171" font-family="Arial" font-size="14" font-weight="700">API WORKFLOWS</text>
+  <rect x="48" y="150" width="294" height="110" rx="18" fill="#27272a"/>
+  <text x="70" y="190" fill="#a1a1aa" font-family="Arial" font-size="14">SYSTEM STATUS</text>
+  <text x="70" y="228" fill="#fafafa" font-family="Arial" font-size="20" font-weight="700">Services operational</text>
+  <rect x="48" y="288" width="294" height="150" rx="18" fill="#111113" stroke="#27272a"/>
+  <text x="70" y="326" fill="#f87171" font-family="Arial" font-size="14" font-weight="700">FASTAPI</text>
+  <text x="70" y="370" fill="#fafafa" font-family="Arial" font-size="20">Endpoint development</text>
+  <text x="70" y="404" fill="#a1a1aa" font-family="Courier New" font-size="14">POST /auth/login  200 OK</text>
+  <rect x="48" y="466" width="294" height="150" rx="18" fill="#111113" stroke="#27272a"/>
+  <text x="70" y="504" fill="#f87171" font-family="Arial" font-size="14" font-weight="700">META INTEGRATIONS</text>
+  <text x="70" y="548" fill="#fafafa" font-family="Arial" font-size="20">Instagram · Facebook</text>
+  <text x="70" y="582" fill="#fafafa" font-family="Arial" font-size="20">WhatsApp APIs</text>
+</svg>
